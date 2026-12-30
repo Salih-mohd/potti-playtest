@@ -7,8 +7,8 @@
   <meta name="robots" content="noindex">
   <title>Potti · Malabar</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BVdJPRfC.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-sd7el69d.css">
+  <script type="module" crossorigin src="./assets/index-CaeuTOcY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C6Dhibhx.css">
 </head>
 <body>
   <canvas id="game" aria-label="Two friends on a motorcycle riding through Malabar at night"></canvas>
@@ -20,6 +20,10 @@
       <span id="startLabel">Loading…</span><span class="arrow" aria-hidden="true">→</span>
     </button>
     <small id="version"></small>
+    <button class="tour" id="tour" disabled>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></svg>
+      Explore locations
+    </button>
   </main>
   <div id="hud" hidden>
     <div class="view">
@@ -30,6 +34,17 @@
       <kbd>F</kbd><span id="fpsValue">–</span> FPS
     </button>
     <div id="speedometer"><strong id="speed">0</strong> km/h<div id="gauge"></div></div>
+    <nav id="preview" aria-label="Location preview" hidden>
+      <button id="previousPlace" aria-label="Previous location" title="Previous location (B)">‹</button>
+      <div class="place">
+        <span id="placeNumber"></span>
+        <strong id="placeName"></strong>
+        <button id="mood" title="Change atmosphere (1–5)"></button>
+      </div>
+      <button id="nextPlace" aria-label="Next location" title="Next location (N)">›</button>
+      <button id="continueRide">Ride from here <kbd>Space</kbd></button>
+    </nav>
+    <div id="notice" role="status" hidden></div>
     <div id="dialogue" lang="ml-Latn" aria-live="polite" aria-atomic="true" hidden>
       <div id="speaker"></div><div id="line"></div>
     </div>
@@ -71,6 +86,9 @@
       <dt>Look around</dt><dd>Drag mouse</dd>
       <dt>Change camera</dt><dd><kbd>C</kbd></dd>
       <dt>Auto / manual ride</dt><dd><kbd>M</kbd></dd>
+      <dt>Previous / next location</dt><dd><kbd>B</kbd> <kbd>N</kbd></dd>
+      <dt>Preview / ride</dt><dd><kbd>Space</kbd></dd>
+      <dt>Atmosphere / auto</dt><dd><kbd>1–5</kbd> <kbd>0</kbd></dd>
       <dt>Restart ride</dt><dd><kbd>R</kbd></dd>
       <dt>Pause / resume</dt><dd><kbd>Esc</kbd></dd>
     </dl>
