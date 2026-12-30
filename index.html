@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#110f20">
+  <meta name="robots" content="noindex">
+  <title>Potti · Malabar</title>
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-BVdJPRfC.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-sd7el69d.css">
+</head>
+<body>
+  <canvas id="game" aria-label="Two friends on a motorcycle riding through Malabar at night"></canvas>
+  <div id="vignette"></div>
+  <main id="title">
+    <div class="location">Malabar, Kerala <i></i> 9:45 PM</div>
+    <h1>Potti</h1>
+    <button class="primary" id="start" disabled>
+      <span id="startLabel">Loading…</span><span class="arrow" aria-hidden="true">→</span>
+    </button>
+    <small id="version"></small>
+  </main>
+  <div id="hud" hidden>
+    <div class="view">
+      <button id="mode"><kbd>M</kbd> <span id="modeName">Auto</span></button>
+      <button id="camera"><kbd>C</kbd> <span id="viewName">Chase</span></button>
+    </div>
+    <button id="fps" title="Hide FPS (F)" aria-label="Hide FPS counter" aria-keyshortcuts="F">
+      <kbd>F</kbd><span id="fpsValue">–</span> FPS
+    </button>
+    <div id="speedometer"><strong id="speed">0</strong> km/h<div id="gauge"></div></div>
+    <div id="dialogue" lang="ml-Latn" aria-live="polite" aria-atomic="true" hidden>
+      <div id="speaker"></div><div id="line"></div>
+    </div>
+  </div>
+  <nav id="tools" aria-label="Game controls">
+    <button id="audio" aria-label="Mute sound" title="Mute sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 9h4l5-4v14l-5-4H3Z"/>
+        <path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/>
+        <path class="off" d="M16 9l6 6m0-6-6 6"/>
+      </svg>
+    </button>
+    <button id="controls" title="Controls" aria-label="Controls">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="1.5" y="5" width="21" height="14" rx="2.5"/>
+        <path d="M5 9h.1M8.5 9h.1M12 9h.1M15.5 9h.1M19 9h.1M5 12h.1M8.5 12h.1M12 12h.1M15.5 12h.1M19 12h.1M8 15.3h8"/>
+      </svg>
+      <span>Controls</span>
+    </button>
+    <button id="pause" aria-label="Pause" title="Pause (Esc)" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></svg>
+    </button>
+  </nav>
+  <dialog id="panel" aria-labelledby="panelTitle">
+    <h2 id="panelTitle">Controls</h2>
+    <div id="display">
+      <label for="quality">Graphics</label>
+      <select id="quality">
+        <option value="performance">Performance</option>
+        <option value="balanced" selected>Balanced</option>
+        <option value="high">High</option>
+      </select>
+      <label for="showFps">Show FPS <kbd>F</kbd></label>
+      <input id="showFps" type="checkbox" checked>
+    </div>
+    <dl id="bindings">
+      <dt>Accelerate / brake</dt><dd><kbd>W</kbd> <kbd>S</kbd></dd>
+      <dt>Steer left / right</dt><dd><kbd>A</kbd> <kbd>D</kbd></dd>
+      <dt>Look around</dt><dd>Drag mouse</dd>
+      <dt>Change camera</dt><dd><kbd>C</kbd></dd>
+      <dt>Auto / manual ride</dt><dd><kbd>M</kbd></dd>
+      <dt>Restart ride</dt><dd><kbd>R</kbd></dd>
+      <dt>Pause / resume</dt><dd><kbd>Esc</kbd></dd>
+    </dl>
+    <button class="primary" id="resume">Back</button>
+    <button class="secondary" id="restart">Restart ride</button>
+  </dialog>
+  <div id="error" role="alert" hidden></div>
+</body>
+</html>
