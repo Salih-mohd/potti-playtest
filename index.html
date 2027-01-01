@@ -7,8 +7,8 @@
   <meta name="robots" content="noindex">
   <title>Potti · Malabar</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-2X-G6-p-.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-QyHqs0Lv.css">
+  <script type="module" crossorigin src="./assets/index-D32odjtl.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Dj3sazVt.css">
 </head>
 <body>
   <canvas id="game" aria-label="Two friends on a motorcycle riding through Malabar at night"></canvas>
@@ -20,12 +20,17 @@
       <span id="startLabel">Loading…</span><span class="arrow" aria-hidden="true">→</span>
     </button>
     <small id="version"></small>
+    <button class="tour" id="shortcut" disabled>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg>
+      Start at phone scene
+    </button>
     <button class="tour" id="tour" disabled>
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5l6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></svg>
       Explore locations
     </button>
   </main>
   <div id="hud" hidden>
+    <button id="message" hidden><kbd>Enter</kbd> <span id="action"></span></button>
     <button id="skip" hidden>Skip intro <kbd>Space</kbd></button>
     <div class="view">
       <button id="mode"><kbd>M</kbd> <span id="modeName">Auto</span></button>
@@ -83,6 +88,8 @@
     </div>
     <dl id="bindings">
       <dt>Skip intro</dt><dd><kbd>Space</kbd></dd>
+      <dt>Open message / reply</dt><dd><kbd>Enter</kbd></dd>
+      <dt>Skip quiet road</dt><dd><kbd>K</kbd></dd>
       <dt>Look around</dt><dd>Drag mouse</dd>
       <dt>Change camera</dt><dd><kbd>C</kbd></dd>
       <dt>Restart</dt><dd><kbd>R</kbd></dd>
